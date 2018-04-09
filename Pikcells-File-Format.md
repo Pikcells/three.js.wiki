@@ -20,4 +20,10 @@ The json container these object properties:
 
 * version - the file version
 * root - the base object containing all model data
-  * test
+  * type - the type of THREE.OBJECT3D
+  * name - the name of the object
+  * position - the relative position of the object
+  * rotation - the relative rotation of the object
+  * scale - the relative scale of the object
+  * geometry - the geometry binary, this needs decoding and processing to THREE.Geometry
+  * children - Array of child objects
