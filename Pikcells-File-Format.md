@@ -27,3 +27,7 @@ The json container these object properties:
   * scale - the relative scale of the object
   * geometry - the geometry binary, this needs decoding and processing to THREE.Geometry
   * children - Array of child objects
+
+## Geometry binary
+
+The geometry binary has compression optimisation techniques based on OPENCTM. It employs element interleaving and byte interleaving as well was grid indexing for faces. These techniques are thoroughly document and explain on the OPENCTM docs which can be found here: http://openctm.sourceforge.net/
