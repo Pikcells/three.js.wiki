@@ -20,4 +20,4 @@ The json container these object properties:
 
 * version - the file version
 * root - the base object containing all model data
-* * test
+  * test
