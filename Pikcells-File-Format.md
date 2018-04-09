@@ -13,3 +13,11 @@ The geometry binary is optimised for LZMA compression and algorithms that are ba
 ## Limitations
 
 The current compressed geometry does not contain normals. This means the normals have to be generated when the file is loaded by the clinet. While this seriously cuts down the file size it does mean time has to be spent by the browser to generate the normals. The normals aren't always what you would like to be as well, since we have to choose between hard and smooth edges we can't have both types of normals on the same piece of geometry at the moment. We choose to use smooth normals, so if you need hard edges you'l have to split vertices at these hard edges so that the normal generation doesn't smooth them away.
+
+## The format
+
+The json container these object properties:
+
+* version - the file version
+* root - the base object containing all model data
+* * test
